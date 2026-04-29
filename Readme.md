@@ -1,0 +1,9 @@
+# Neo DB
+DATABASE_URL=
+PORT=8000
+HOST=0.0.0.0
+
+# Arcjet
+ARCJET_KEY=""
+ARCJET_ENV="development"
+ARCJET_MODE="LIVE"
